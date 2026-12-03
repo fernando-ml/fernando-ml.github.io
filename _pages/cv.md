@@ -5,7 +5,7 @@ permalink: /cv/
 excerpt: "Education, research and industry experience, technical skills, and academic service of Fernando Martínez-López. Download the current CV."
 ---
 
-<p class="page-lead">Computer Science PhD student researching reinforcement learning, with prior experience building and evaluating applied machine learning and quantitative models.</p>
+<p class="page-lead">I am a Computer Science PhD student at Fordham University. I study representation learning and world models for reinforcement learning, with a current focus on decentralized multi-agent learning.</p>
 <div class="cv-actions"><a  href="{{ '/files/Fernando_Martinez_CV.pdf' | relative_url }}">Download CV (PDF)</a><a  href="mailto:{{ site.author.email }}">Contact me</a></div>
 <h2>Education</h2>
 <div class="experience-list">{% for degree in site.data.profile.education %}<article class="experience-item"><p class="experience-date">{{ degree.dates }}</p><div><h3>{{ degree.degree }}</h3><p class="experience-company">{{ degree.institution }}</p><p>{{ degree.detail }}</p></div></article>{% endfor %}</div>
